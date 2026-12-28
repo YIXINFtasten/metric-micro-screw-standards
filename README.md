@@ -1,0 +1,92 @@
+# Metric Micro Screw & SEMS Standards Reference (M1–M3 / M1.6–M6)
+
+Open, machine-readable cross-reference tables (`CSV` & `JSON`) for mechanical engineers, CAD designers, and OEM procurement teams working across **DIN**, **ISO**, **JIS**, and **ASME** miniature fastener standards.
+
+> **Engineering Notice:** Reference standard cross-mappings and published nominal envelopes are provided for BOM triage and drawing review only. Regional standards (especially traditional `JIS B 1111` vs. ISO-harmonized revisions, legacy `DIN 7985` vs. `ISO 7045`, and `JIS B 1188` vs. `DIN 6900 / ISO 10644`) are **not automatically 1:1 drop-in interchangeable**. Always verify head diameter (`dk`), head height (`k`), cross-recess number, under-head fillet, and tolerances against your controlled engineering drawing.
+
+---
+
+## 1. Metric Micro Screw Cross-Reference (DIN ↔ ISO ↔ JIS)
+
+Full dataset: [`data/din_iso_jis_micro_screws_cross_reference.csv`](data/din_iso_jis_micro_screws_cross_reference.csv)
+
+| Family | Primary Standards | Head Profile | Drive System | Typical Micro Size Focus | Engineering Reference & Spec Page |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Socket Head Cap | **DIN 912 / ISO 4762** | Standard cylindrical cap | Internal hex | M1.4–M3 | [DIN 912 Micro Screws](https://yixinfastening.com/din-912-screws/) |
+| Low-Head Socket Cap | **DIN 7984** | Compact low cylindrical head | Internal hex | M1.4–M3 | [DIN 7984 Low Head Screws](https://yixinfastening.com/din-7984-low-head-screws/) |
+| Torx Socket Head Cap | **ISO 14579** *(DIN EN ISO 14579)* | Standard cylindrical cap | Six-lobe (Torx) | M2–M3 | [ISO 14579 Torx Screws](https://yixinfastening.com/iso-14579-torx-screws/) |
+| Torx Low Cheese Head | **ISO 14580** *(DIN EN ISO 14580)* | Low-profile cheese head | Six-lobe (Torx) | M1.6–M3 | [ISO 14580 Torx Screws](https://yixinfastening.com/iso-14580-torx-screws/) |
+| Cross-Recessed Pan Head | **DIN 7985 / ISO 7045 / JIS B 1111** | Rounded pan head | Cross recess (PH / JIS) | M1–M3 | [Pan Head Micro Screws](https://yixinfastening.com/din-7985-pan-head-micro-screws/) |
+| Torx Pan Head | **ISO 14583** | Rounded pan head | Six-lobe (Torx) | M1.6–M3 | [DIN 7985 vs. ISO 14583 Guide](https://yixinfastening.com/din-7985-iso-7045-vs-iso-14583-pan-head-micro-screws-guide/) |
+| 90° Countersunk Flat Head | **DIN 965 / ISO 7046 / ISO 14581 / ISO 10642** | 90° flat countersunk (L includes head) | PH / Six-lobe Torx / Hex | M1–M3 | [DIN 965 / ISO 14581 Countersunk](https://yixinfastening.com/din-965-countersunk-micro-screws/) |
+| Button Head Socket | **ISO 7380-1** (domed) / **ISO 7380-2** (flanged) | Low domed / integral flange | Internal hex | M1.6–M3 | [ISO 7380 Button Head Screws](https://yixinfastening.com/iso-7380-button-head-micro-screws/) |
+| Ultra-Thin Wafer Head | Drawing-defined OEM profile | Flat-bottom ultra-thin wafer head | Six-lobe Torx / PH / Hex | M1–M3 | [Ultra-Thin Wafer Head Micro Screws](https://yixinfastening.com/wafer-head-micro-screws/) |
+| Thread-Forming (Plastic & Metal) | Wide-spaced plastic / **DIN 7500** trilobular metal | Pan, wafer, countersunk, custom | Six-lobe Torx / PH | M1–M3 | [Plastic vs. Trilobular Metal Guide](https://yixinfastening.com/plastic-vs-trilobular-metal-thread-forming-micro-screws-m1-m3/) |
+| SEMS Captive Washer Screws | **DIN 6900 / ISO 10644 / JIS B 1188 / ASME B18.13** | Pan, hex, cheese + captive washer(s) | PH / Torx / Hex | M1.6–M6 | [SEMS Captive Washer Screws](https://yixinfastening.com/sems-screws/) |
+
+---
+
+## 2. Pan Head BOM Swap Trap: Traditional JIS B 1111 vs. DIN 7985 vs. ISO 7045 (M1.6–M3)
+
+Full dataset: [`data/pan_head_jis_b1111_vs_din_7985_iso_7045_m16_m3.csv`](data/pan_head_jis_b1111_vs_din_7985_iso_7045_m16_m3.csv)  
+Detailed interactive checker: [JIS B 1111 vs. DIN 7985 / ISO 7045 Interchangeability Guide](https://yixinfastening.com/jis-b-1111-vs-din-7985-iso-7045-pan-head-micro-screws-guide/)
+
+| Nominal Size | Thread Pitch | ISO 7045 (`dk` / `k` / Drive) | Legacy DIN 7985 (`dk` / `k` / Drive) | Traditional JIS B 1111 (`dk` / `k` / Drive) | Key Substitution Risk |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **M1.6** | 0.35 mm | 3.2 mm / 1.3 mm / **PH0** | 3.2 mm / 1.3 mm / **PH0** | 3.2 mm / 1.3 mm / **No. 0** | Closest envelope; confirm recess gauge & under-head fillet |
+| **M2** | 0.40 mm | 4.0 mm / 1.6 mm / **PH0** | 4.0 mm / 1.6 mm / **PH0** | **3.5 mm** / 1.3–1.7 mm / **No. 1** | **High:** 0.5 mm head OD jump + `PH0` vs. `No. 1` bit mismatch |
+| **M2.5** | 0.45 mm | 5.0 mm / 2.1 mm / **PH1** | 5.0 mm / 2.0 mm / **PH1** | **4.5 mm** / 1.7–2.0 mm / **No. 1** | **Medium–High:** 0.5 mm wider ISO/DIN head can bind in JIS pockets |
+| **M3** | 0.50 mm | **5.6 mm** / 2.4 mm / **PH1** | **6.0 mm** / 2.4 mm / **PH1** | **5.5 mm** / 2.0–2.15 mm / **No. 2** | **High:** `PH1` vs. `No. 2` bit mismatch + DIN 7985 6.0 mm OD clash |
+
+---
+
+## 3. SEMS Captive Washer Standards & DIN 6902–6908 Washer Map (M1.6–M6)
+
+Full datasets:
+- [`data/sems_standards_din6900_jis_b1188_asme_b1813.csv`](data/sems_standards_din6900_jis_b1188_asme_b1813.csv)
+- [`data/sems_captive_washers_din6902_6908.csv`](data/sems_captive_washers_din6902_6908.csv)
+
+Engineering guides:
+- [DIN 6900 vs. JIS B 1188 vs. ASME B18.13 SEMS Standards Guide](https://yixinfastening.com/din-6900-jis-b-1188-asme-b18-13-sems-screw-standards-guide/)
+- [Flat vs. Conical (DIN 6908) vs. Square Terminal Clamp Washers](https://yixinfastening.com/sems-flat-vs-conical-vs-square-terminal-clamp-washers-guide/)
+
+| DIN Captive Washer Spec | Geometry | Primary Engineering Role | Critical Drawing Lock |
+| :--- | :--- | :--- | :--- |
+| **DIN 6902** | Plain flat captive washer | Load spreading over slots, plastics & coated panels | Washer OD (normal vs. small OD like JIS `P=4`) & thickness |
+| **DIN 6904** | Curved spring washer (*Federscheibe*) | Light-load axial take-up in low-torque instruments | Free height vs. compressed height & screw property class |
+| **DIN 6905** | Helical split spring lock washer (*Federringe*) | Upper washer in 3-piece spring + flat assemblies (`JIS P=3/P=4`) | Never seat directly on soft aluminum/plastic; stack spring on top of flat |
+| **DIN 6907** | External-tooth serrated lock washer (*Fächerscheibe*) | Conductive metal grounding continuity & rotational bite | Confirm paint/oxide breakthrough intent; avoid brittle plastics |
+| **DIN 6908** | Conical spring / Belleville washer (*Spannscheibe*) | Compact high-stiffness elastic follow-up across thermal cycling | Specify dome orientation (crown facing screw head) |
+| **Square Terminal Plate** | Custom electrical wire-clamping plate | Anti-rotating linear clamping for solid/stranded copper wire | Square width/length, wire-groove/lip orientation & conductive finish |
+
+---
+
+## 4. Machine-Readable Datasets in This Repository
+
+- `data/din_iso_jis_micro_screws_cross_reference.csv` — Core metric micro screw & SEMS family cross-reference
+- `data/pan_head_jis_b1111_vs_din_7985_iso_7045_m16_m3.csv` — M1.6–M3 pan head envelope & driver comparison
+- `data/sems_standards_din6900_jis_b1188_asme_b1813.csv` — Regional SEMS screw standards (`DIN 6900`, `DIN 6901`, `JIS B 1188`, `JIS B 1187`, `ASME B18.13`)
+- `data/sems_captive_washers_din6902_6908.csv` — Captive washer spec map (`DIN 6902`–`DIN 6908` + square terminal clamp plates)
+- `data/standards_dataset.json` — Combined JSON bundle for BOM scripts, CAD tooling, and AI documentation indexing
+
+---
+
+## 5. Additional Open Engineering Tools & Documentation
+
+- **All 35 Technical Micro-Screw & SEMS Engineering Guides:** https://yixinfastening.com/technical-guides/
+- **DIN ↔ ISO Micro Screw Equivalent Lookup:** https://yixinfastening.com/iso-14579-iso-14580-din-equivalent-chart-micro-screws/
+- **1-Minute M1–M3 Custom Micro Screw Spec Builder:** https://yixinfastening.com/custom-precision-screws/#configure-custom
+- **Plain-Text AI / LLM Index (`llms.txt`):** https://yixinfastening.com/llms.txt
+
+---
+
+## Maintained By
+
+**[YIXIN FASTENING](https://yixinfastening.com/) (Shenzhen Yixin Hardware Co., Ltd.)** — Founded in 2014 (Longhua, Shenzhen office & Huiyang, Huizhou 3,000 m² plant, Guangdong, China).
+- **In-House Manufacturing:** M1–M3 standard & drawing-defined micro screws (60 precision cold heading + 40 automatic thread rolling machines + 5 automatic optical sorting systems; 50M pcs/month typical output).
+- **SEMS Automatic Assembly:** M1.6–M6 captive-washer screw assemblies (distinct from M1–M3 in-house screw forming).
+- **Broader Supply Range:** 123 reference fastener SKUs (`SUP-001`–`SUP-123`) in confirmed 304/316 stainless steel, carbon steel and brass, with coordinated outsourced finishes (zinc, nickel, black oxide, passivation, pre-applied nylon thread-locking patch).
+- **Regional OEM Procurement Pages:** [USA Micro Screws](https://yixinfastening.com/usa-micro-screws/) · [Germany Micro Screws](https://yixinfastening.com/germany-micro-screws/) · [Global Markets](https://yixinfastening.com/markets/)
+- **Contact:** `sales@yixinfastening.com` | https://yixinfastening.com/request-a-quote/
+
+Licensed under the [MIT License](LICENSE).
