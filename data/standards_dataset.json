@@ -1,0 +1,265 @@
+{
+  "name": "metric-micro-screw-standards",
+  "maintainer": {
+    "legal_entity": "Shenzhen Yixin Hardware Co., Ltd.",
+    "brand": "YIXIN FASTENING",
+    "website": "https://yixinfastening.com/",
+    "llms_txt": "https://yixinfastening.com/llms.txt",
+    "technical_guides": "https://yixinfastening.com/technical-guides/",
+    "spec_builder": "https://yixinfastening.com/custom-precision-screws/#configure-custom",
+    "location": "Shenzhen, Guangdong, China",
+    "contact_email": "sales@yixinfastening.com"
+  },
+  "notice": "Reference published standard cross-mappings only; verify exact dimensions and tolerances against your controlled engineering drawing.",
+  "datasets": {
+    "micro_screw_cross_reference": [
+      {
+        "family": "Socket Head Cap",
+        "primary_standards": "DIN 912 / ISO 4762",
+        "head_profile": "Standard cylindrical cap",
+        "drive_system": "Internal hex",
+        "typical_micro_size_focus": "M1.4-M3",
+        "length_reference_rule": "Under-head length L",
+        "reference_url": "https://yixinfastening.com/din-912-screws/"
+      },
+      {
+        "family": "Low-Head Socket Cap",
+        "primary_standards": "DIN 7984",
+        "head_profile": "Low cylindrical cap",
+        "drive_system": "Internal hex",
+        "typical_micro_size_focus": "M1.4-M3",
+        "length_reference_rule": "Under-head length L",
+        "reference_url": "https://yixinfastening.com/din-7984-low-head-screws/"
+      },
+      {
+        "family": "Torx Socket Head Cap",
+        "primary_standards": "ISO 14579 (DIN EN ISO 14579)",
+        "head_profile": "Standard cylindrical cap",
+        "drive_system": "Six-lobe Torx",
+        "typical_micro_size_focus": "M2-M3",
+        "length_reference_rule": "Under-head length L",
+        "reference_url": "https://yixinfastening.com/iso-14579-torx-screws/"
+      },
+      {
+        "family": "Torx Low Cheese Head",
+        "primary_standards": "ISO 14580 (DIN EN ISO 14580)",
+        "head_profile": "Low cheese head",
+        "drive_system": "Six-lobe Torx",
+        "typical_micro_size_focus": "M1.6-M3",
+        "length_reference_rule": "Under-head length L",
+        "reference_url": "https://yixinfastening.com/iso-14580-torx-screws/"
+      },
+      {
+        "family": "Cross-Recessed Pan Head",
+        "primary_standards": "DIN 7985 / ISO 7045 / JIS B 1111",
+        "head_profile": "Rounded pan head",
+        "drive_system": "Cross recess (PH / JIS)",
+        "typical_micro_size_focus": "M1-M3",
+        "length_reference_rule": "Under-head length L",
+        "reference_url": "https://yixinfastening.com/din-7985-pan-head-micro-screws/"
+      },
+      {
+        "family": "Torx Pan Head",
+        "primary_standards": "ISO 14583",
+        "head_profile": "Rounded pan head",
+        "drive_system": "Six-lobe Torx",
+        "typical_micro_size_focus": "M1.6-M3",
+        "length_reference_rule": "Under-head length L",
+        "reference_url": "https://yixinfastening.com/din-7985-iso-7045-vs-iso-14583-pan-head-micro-screws-guide/"
+      },
+      {
+        "family": "90-Deg Countersunk Flat Head",
+        "primary_standards": "DIN 965 / ISO 7046 / ISO 14581 / ISO 10642",
+        "head_profile": "90-degree flat countersunk",
+        "drive_system": "PH / Six-lobe Torx / Internal hex",
+        "typical_micro_size_focus": "M1-M3",
+        "length_reference_rule": "Overall length L (includes head)",
+        "reference_url": "https://yixinfastening.com/din-965-countersunk-micro-screws/"
+      },
+      {
+        "family": "Button Head Socket",
+        "primary_standards": "ISO 7380-1 / ISO 7380-2",
+        "head_profile": "Low domed / integral flange",
+        "drive_system": "Internal hex",
+        "typical_micro_size_focus": "M1.6-M3",
+        "length_reference_rule": "Under-head length L",
+        "reference_url": "https://yixinfastening.com/iso-7380-button-head-micro-screws/"
+      },
+      {
+        "family": "Ultra-Thin Wafer Head",
+        "primary_standards": "Drawing-defined OEM profile",
+        "head_profile": "Flat-bottom ultra-thin wafer head",
+        "drive_system": "Six-lobe Torx / PH / Internal hex",
+        "typical_micro_size_focus": "M1-M3",
+        "length_reference_rule": "Under-head length L",
+        "reference_url": "https://yixinfastening.com/wafer-head-micro-screws/"
+      },
+      {
+        "family": "Thread-Forming (Plastic & Metal)",
+        "primary_standards": "Wide-spaced plastic / DIN 7500 trilobular metal",
+        "head_profile": "Pan / wafer / countersunk / custom",
+        "drive_system": "Six-lobe Torx / PH",
+        "typical_micro_size_focus": "M1-M3",
+        "length_reference_rule": "Under-head L (overall L for countersunk)",
+        "reference_url": "https://yixinfastening.com/plastic-vs-trilobular-metal-thread-forming-micro-screws-m1-m3/"
+      },
+      {
+        "family": "SEMS Captive Washer Screws",
+        "primary_standards": "DIN 6900 / ISO 10644 / JIS B 1188 / ASME B18.13",
+        "head_profile": "Pan / hex / cheese + captive washer(s)",
+        "drive_system": "PH / Six-lobe Torx / Hex",
+        "typical_micro_size_focus": "M1.6-M6",
+        "length_reference_rule": "Under-head length L (verify free thread below stack)",
+        "reference_url": "https://yixinfastening.com/sems-screws/"
+      }
+    ],
+    "pan_head_jis_vs_din_iso_m16_m3": [
+      {
+        "nominal_size": "M1.6",
+        "thread_pitch_mm": "0.35",
+        "iso7045_dk_max_mm": "3.2",
+        "iso7045_k_max_mm": "1.3",
+        "iso7045_drive": "PH0",
+        "din7985_legacy_dk_max_mm": "3.2",
+        "din7985_legacy_k_max_mm": "1.3",
+        "din7985_drive": "PH0",
+        "jis_b1111_trad_dk_max_mm": "3.2",
+        "jis_b1111_trad_k_range_mm": "1.3",
+        "jis_b1111_trad_drive": "No. 0",
+        "swap_risk_level": "Low",
+        "key_engineering_note": "Closest envelope; still verify recess gauge penetration and under-head fillet radius"
+      },
+      {
+        "nominal_size": "M2",
+        "thread_pitch_mm": "0.40",
+        "iso7045_dk_max_mm": "4.0",
+        "iso7045_k_max_mm": "1.6",
+        "iso7045_drive": "PH0",
+        "din7985_legacy_dk_max_mm": "4.0",
+        "din7985_legacy_k_max_mm": "1.6",
+        "din7985_drive": "PH0",
+        "jis_b1111_trad_dk_max_mm": "3.5",
+        "jis_b1111_trad_k_range_mm": "1.3-1.7",
+        "jis_b1111_trad_drive": "No. 1",
+        "swap_risk_level": "High",
+        "key_engineering_note": "0.5 mm head OD jump plus PH0 vs No. 1 cross-recess bit mismatch"
+      },
+      {
+        "nominal_size": "M2.5",
+        "thread_pitch_mm": "0.45",
+        "iso7045_dk_max_mm": "5.0",
+        "iso7045_k_max_mm": "2.1",
+        "iso7045_drive": "PH1",
+        "din7985_legacy_dk_max_mm": "5.0",
+        "din7985_legacy_k_max_mm": "2.0",
+        "din7985_drive": "PH1",
+        "jis_b1111_trad_dk_max_mm": "4.5",
+        "jis_b1111_trad_k_range_mm": "1.7-2.0",
+        "jis_b1111_trad_drive": "No. 1",
+        "swap_risk_level": "Medium-High",
+        "key_engineering_note": "0.5 mm wider ISO/DIN head can bind inside counterbores sized for traditional JIS"
+      },
+      {
+        "nominal_size": "M3",
+        "thread_pitch_mm": "0.50",
+        "iso7045_dk_max_mm": "5.6",
+        "iso7045_k_max_mm": "2.4",
+        "iso7045_drive": "PH1",
+        "din7985_legacy_dk_max_mm": "6.0",
+        "din7985_legacy_k_max_mm": "2.4",
+        "din7985_drive": "PH1",
+        "jis_b1111_trad_dk_max_mm": "5.5",
+        "jis_b1111_trad_k_range_mm": "2.0-2.15",
+        "jis_b1111_trad_drive": "No. 2",
+        "swap_risk_level": "High",
+        "key_engineering_note": "PH1 vs No. 2 bit mismatch plus legacy DIN 7985 6.0 mm head interference"
+      }
+    ],
+    "sems_regional_standards": [
+      {
+        "standard_family": "DIN 6900",
+        "superseded_or_related": "ISO 10644 (plain washer SEMS)",
+        "system_region": "Metric / Europe",
+        "status": "Withdrawn (legacy prints active)",
+        "washer_designation_style": "Paired with DIN 6902 / 6904 / 6905 / 6907 / 6908 captive washers",
+        "interchangeability_note": "Always confirm exact head type drive and captive washer OD/thickness"
+      },
+      {
+        "standard_family": "DIN 6901",
+        "superseded_or_related": "ISO 10510 (tapping SEMS)",
+        "system_region": "Metric / Europe",
+        "status": "Withdrawn (legacy prints active)",
+        "washer_designation_style": "Tapping screw body + captive plain or spring/lock washer",
+        "interchangeability_note": "Verify tapping thread profile point style and washer OD"
+      },
+      {
+        "standard_family": "JIS B 1188",
+        "superseded_or_related": "Not 1:1 equivalent to ISO 10644",
+        "system_region": "Metric / Japan & Asia",
+        "status": "Active",
+        "washer_designation_style": "P=1 plain; P=2 split spring; P=3 spring + normal flat; P=4 spring + small-OD flat",
+        "interchangeability_note": "Check P=3 vs P=4 washer OD and head profile before substituting"
+      },
+      {
+        "standard_family": "JIS B 1187",
+        "superseded_or_related": "Hex head SEMS",
+        "system_region": "Metric / Japan & Asia",
+        "status": "Active",
+        "washer_designation_style": "I=1 plain; I=3 spring + normal flat; I=4 spring + small flat",
+        "interchangeability_note": "Verify JIS vs DIN/ISO hex across-flats wrench width"
+      },
+      {
+        "standard_family": "ASME B18.13 / B18.13.1M",
+        "superseded_or_related": "Inch (B18.13) & Metric (.1M)",
+        "system_region": "North America",
+        "status": "Active",
+        "washer_designation_style": "Descriptive callout of head/drive + captive washer style",
+        "interchangeability_note": "Do not mix inch threads with metric holes; verify washer OD and run-out"
+      }
+    ],
+    "sems_captive_washers": [
+      {
+        "spec_code": "DIN 6902",
+        "german_name": "Flache Scheiben",
+        "washer_geometry": "Plain flat captive washer",
+        "primary_engineering_role": "Distributes load over slots plastics and coated panels",
+        "critical_drawing_lock": "Confirm normal vs small OD (e.g. JIS P=4) and thickness"
+      },
+      {
+        "spec_code": "DIN 6904",
+        "german_name": "Federscheiben",
+        "washer_geometry": "Curved spring washer",
+        "primary_engineering_role": "Light-load axial take-up in low-torque instrument assemblies",
+        "critical_drawing_lock": "Confirm free vs compressed height and screw property class"
+      },
+      {
+        "spec_code": "DIN 6905",
+        "german_name": "Federringe",
+        "washer_geometry": "Helical split spring lock washer",
+        "primary_engineering_role": "Upper washer in 3-piece spring + flat assemblies (JIS P=3/P=4)",
+        "critical_drawing_lock": "Do not seat directly on soft plastic/aluminum; stack spring above flat"
+      },
+      {
+        "spec_code": "DIN 6907",
+        "german_name": "Faecherscheiben",
+        "washer_geometry": "External-tooth serrated lock washer",
+        "primary_engineering_role": "Conductive grounding continuity and rotational bite on metal brackets",
+        "critical_drawing_lock": "Confirm paint/oxide breakthrough intent; avoid brittle plastics"
+      },
+      {
+        "spec_code": "DIN 6908",
+        "german_name": "Spannscheiben",
+        "washer_geometry": "Conical spring (Belleville) washer",
+        "primary_engineering_role": "Compact high-stiffness elastic follow-up across thermal cycling & relaxation",
+        "critical_drawing_lock": "Specify dome orientation (crown facing screw head)"
+      },
+      {
+        "spec_code": "Square Terminal Plate",
+        "german_name": "Custom OEM terminal print",
+        "washer_geometry": "Captive square wire-clamping plate",
+        "primary_engineering_role": "Anti-rotating vertical wire clamping in electrical terminal blocks and relays",
+        "critical_drawing_lock": "Lock square width/length wire-groove/lip direction and conductive finish"
+      }
+    ]
+  }
+}

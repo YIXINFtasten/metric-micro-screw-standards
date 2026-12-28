@@ -1,0 +1,6 @@
+standard_family,superseded_or_related,system_region,status,washer_designation_style,interchangeability_note
+DIN 6900,ISO 10644 (plain washer SEMS),Metric / Europe,Withdrawn (legacy prints active),Paired with DIN 6902 / 6904 / 6905 / 6907 / 6908 captive washers,Always confirm exact head type drive and captive washer OD/thickness
+DIN 6901,ISO 10510 (tapping SEMS),Metric / Europe,Withdrawn (legacy prints active),Tapping screw body + captive plain or spring/lock washer,Verify tapping thread profile point style and washer OD
+JIS B 1188,Not 1:1 equivalent to ISO 10644,Metric / Japan & Asia,Active,P=1 plain; P=2 split spring; P=3 spring + normal flat; P=4 spring + small-OD flat,Check P=3 vs P=4 washer OD and head profile before substituting
+JIS B 1187,Hex head SEMS,Metric / Japan & Asia,Active,I=1 plain; I=3 spring + normal flat; I=4 spring + small flat,Verify JIS vs DIN/ISO hex across-flats wrench width
+ASME B18.13 / B18.13.1M,Inch (B18.13) & Metric (.1M),North America,Active,Descriptive callout of head/drive + captive washer style,Do not mix inch threads with metric holes; verify washer OD and run-out

@@ -1,0 +1,7 @@
+spec_code,german_name,washer_geometry,primary_engineering_role,critical_drawing_lock
+DIN 6902,Flache Scheiben,Plain flat captive washer,Distributes load over slots plastics and coated panels,Confirm normal vs small OD (e.g. JIS P=4) and thickness
+DIN 6904,Federscheiben,Curved spring washer,Light-load axial take-up in low-torque instrument assemblies,Confirm free vs compressed height and screw property class
+DIN 6905,Federringe,Helical split spring lock washer,Upper washer in 3-piece spring + flat assemblies (JIS P=3/P=4),Do not seat directly on soft plastic/aluminum; stack spring above flat
+DIN 6907,Faecherscheiben,External-tooth serrated lock washer,Conductive grounding continuity and rotational bite on metal brackets,Confirm paint/oxide breakthrough intent; avoid brittle plastics
+DIN 6908,Spannscheiben,Conical spring (Belleville) washer,Compact high-stiffness elastic follow-up across thermal cycling & relaxation,Specify dome orientation (crown facing screw head)
+Square Terminal Plate,Custom OEM terminal print,Captive square wire-clamping plate,Anti-rotating vertical wire clamping in electrical terminal blocks and relays,Lock square width/length wire-groove/lip direction and conductive finish
