@@ -1,3 +1,17 @@
+<p align="center">
+  <a href="https://yixinfastening.com/">
+    <img src="assets/banner.png" alt="YIXIN FASTENING — Metric Micro Screw & SEMS Standards Reference (M1–M3 / M1.6–M6)" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://yixinfastening.com/"><img src="https://img.shields.io/badge/Website-yixinfastening.com-DF0005?style=flat-square" alt="Website"></a>
+  <img src="https://img.shields.io/badge/Micro_Screws-M1_to_M3-141414?style=flat-square" alt="M1 to M3">
+  <img src="https://img.shields.io/badge/SEMS_Assembly-M1.6_to_M6-0284C7?style=flat-square" alt="M1.6 to M6 SEMS">
+  <img src="https://img.shields.io/badge/Format-CSV_%2B_JSON-0F766E?style=flat-square" alt="CSV + JSON">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-334155?style=flat-square" alt="MIT License"></a>
+</p>
+
 # Metric Micro Screw & SEMS Standards Reference (M1–M3 / M1.6–M6)
 
 Open, machine-readable cross-reference tables (`CSV` & `JSON`) for mechanical engineers, CAD designers, and OEM procurement teams working across **DIN**, **ISO**, **JIS**, and **ASME** miniature fastener standards.
