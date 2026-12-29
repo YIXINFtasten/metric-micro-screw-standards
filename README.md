@@ -28,7 +28,7 @@ All CAD models in [`cad/`](cad/CAD_MODELS.md) are verified closed 2-manifold sol
 - **DIN 912 / ISO 4762 Socket Cap (`M1.4×4` to `M3×10`, 5 sizes):** https://yixinfastening.com/din-912-screws/#cad-downloads
 - **DIN 7984 Low-Head Socket (`M1.6×5` to `M3×8`, 4 sizes):** https://yixinfastening.com/din-7984-low-head-screws/#cad-downloads
 - **ISO 14579 Torx Socket Cap (`M2×6` to `M3×8`, 4 sizes):** https://yixinfastening.com/iso-14579-torx-screws/#cad-downloads
-- **ISO 14580 Torx Cheese Head (`M1.6×4` to `M3×8`, 5 sizes):** https://yixinfastening.com/iso-14580-torx-screws/#cad-downloads
+- **ISO 14580 Torx Cheese Head (`M2-M3`, 4 references; M1.6 x 4 is custom):** https://yixinfastening.com/iso-14580-torx-screws/#cad-downloads
 - **SEMS Captive Flat + Spring Washer `P=3` (`M2×5` to `M4×10`, 4 sizes):** https://yixinfastening.com/sems-screws/#cad-downloads
 - **Ultra-Thin Wafer Head (`M1.4×3` to `M2.5×5`, 4 sizes):** https://yixinfastening.com/wafer-head-micro-screws/#cad-downloads
 - **DIN 7985 / ISO 7045 Pan Head (`M1.6×4` to `M3×8`, 4 sizes):** https://yixinfastening.com/din-7985-pan-head-micro-screws/#cad-downloads
@@ -55,7 +55,7 @@ Full dataset: [`data/din_iso_jis_micro_screws_cross_reference.csv`](data/din_iso
 | Socket Head Cap | **DIN 912 / ISO 4762** | Standard cylindrical cap | Internal hex | M1.4–M3 | [DIN 912 Micro Screws](https://yixinfastening.com/din-912-screws/) |
 | Low-Head Socket Cap | **DIN 7984** | Compact low cylindrical head | Internal hex | M1.4–M3 | [DIN 7984 Low Head Screws](https://yixinfastening.com/din-7984-low-head-screws/) |
 | Torx Socket Head Cap | **ISO 14579** *(DIN EN ISO 14579)* | Standard cylindrical cap | Six-lobe (Torx) | M2–M3 | [ISO 14579 Torx Screws](https://yixinfastening.com/iso-14579-torx-screws/) |
-| Torx Low Cheese Head | **ISO 14580** *(DIN EN ISO 14580)* | Low-profile cheese head | Six-lobe (Torx) | M1.6–M3 | [ISO 14580 Torx Screws](https://yixinfastening.com/iso-14580-torx-screws/) |
+| Torx Low Cheese Head | **ISO 14580** *(DIN EN ISO 14580)* | Low-profile cheese head | Six-lobe (Torx) | M2–M3 | [ISO 14580 Torx Screws](https://yixinfastening.com/iso-14580-torx-screws/) |
 | Cross-Recessed Pan Head | **DIN 7985 / ISO 7045 / JIS B 1111** | Rounded pan head | Cross recess (PH / JIS) | M1–M3 | [Pan Head Micro Screws](https://yixinfastening.com/din-7985-pan-head-micro-screws/) |
 | Torx Pan Head | **ISO 14583** | Rounded pan head | Six-lobe (Torx) | M1.6–M3 | [DIN 7985 vs. ISO 14583 Guide](https://yixinfastening.com/din-7985-iso-7045-vs-iso-14583-pan-head-micro-screws-guide/) |
 | 90° Countersunk Flat Head | **DIN 965 / ISO 7046 / ISO 14581 / ISO 10642** | 90° flat countersunk (L includes head) | PH / Six-lobe Torx / Hex | M1–M3 | [DIN 965 / ISO 14581 Countersunk](https://yixinfastening.com/din-965-countersunk-micro-screws/) |
@@ -134,3 +134,7 @@ Engineering guides:
 - **Contact:** `sales@yixinfastening.com` | https://yixinfastening.com/request-a-quote/
 
 Licensed under the [MIT License](LICENSE).
+
+### ISO 14580 reference correction · 2026-12-29
+
+The M2 × 5 model uses a 1.55 mm maximum head height. Retire the earlier 1.30 mm model. The illustrated M1.6 variant is custom, outside [ISO 14580:2011](https://www.iso.org/standard/56456.html). Reference geometry only: simplified drive and thread; confirm the production drawing before use.
