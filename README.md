@@ -23,7 +23,16 @@ Open, machine-readable cross-reference tables (`CSV` & `JSON`) and watertight 1:
 
 ## 1. Free Watertight 3D CAD Models (`STEP AP214` + Interactive `STL` + `OBJ`)
 
-All CAD models in [`cad/`](cad/CAD_MODELS.md) are verified closed 2-manifold solids at 1:1 millimeter scale. Click any **`.stl`** link to spin the interactive 3D model directly inside GitHub, or download the **`.step`** (ISO 10303-21 AP214) for SolidWorks, Fusion 360, FreeCAD, Creo, or Onshape.
+All CAD models in [`cad/`](cad/CAD_MODELS.md) are verified closed 2-manifold solids at 1:1 millimeter scale. Click any **`.stl`** link to spin the interactive 3D model directly inside GitHub, or browse the complete **8-series × 34-size instant download library (`M1.4`–`M3` & `M2`–`M4` SEMS)** directly on `yixinfastening.com`:
+
+- **DIN 912 / ISO 4762 Socket Cap (`M1.4×4` to `M3×10`, 5 sizes):** https://yixinfastening.com/din-912-screws/#cad-downloads
+- **DIN 7984 Low-Head Socket (`M1.6×5` to `M3×8`, 4 sizes):** https://yixinfastening.com/din-7984-low-head-screws/#cad-downloads
+- **ISO 14579 Torx Socket Cap (`M2×6` to `M3×8`, 4 sizes):** https://yixinfastening.com/iso-14579-torx-screws/#cad-downloads
+- **ISO 14580 Torx Cheese Head (`M1.6×4` to `M3×8`, 5 sizes):** https://yixinfastening.com/iso-14580-torx-screws/#cad-downloads
+- **SEMS Captive Flat + Spring Washer `P=3` (`M2×5` to `M4×10`, 4 sizes):** https://yixinfastening.com/sems-screws/#cad-downloads
+- **Ultra-Thin Wafer Head (`M1.4×3` to `M2.5×5`, 4 sizes):** https://yixinfastening.com/wafer-head-micro-screws/#cad-downloads
+- **DIN 7985 / ISO 7045 Pan Head (`M1.6×4` to `M3×8`, 4 sizes):** https://yixinfastening.com/din-7985-pan-head-micro-screws/#cad-downloads
+- **DIN 965 / ISO 14581 90° Countersunk (`M1.6×4` to `M3×8`, 4 sizes):** https://yixinfastening.com/din-965-countersunk-micro-screws/#cad-downloads
 
 | DIN 912 / ISO 4762 M2 × 6 Socket Cap | ISO 14580 M2 × 5 Torx T6 Cheese Head |
 | :---: | :---: |
