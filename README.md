@@ -8,19 +8,36 @@
   <a href="https://yixinfastening.com/"><img src="https://img.shields.io/badge/Website-yixinfastening.com-DF0005?style=flat-square" alt="Website"></a>
   <img src="https://img.shields.io/badge/Micro_Screws-M1_to_M3-141414?style=flat-square" alt="M1 to M3">
   <img src="https://img.shields.io/badge/SEMS_Assembly-M1.6_to_M6-0284C7?style=flat-square" alt="M1.6 to M6 SEMS">
-  <img src="https://img.shields.io/badge/Format-CSV_%2B_JSON-0F766E?style=flat-square" alt="CSV + JSON">
+  <img src="https://img.shields.io/badge/3D_CAD-STEP_%2B_STL_%2B_OBJ-7C3AED?style=flat-square" alt="STEP + STL + OBJ">
+  <img src="https://img.shields.io/badge/Data-CSV_%2B_JSON-0F766E?style=flat-square" alt="CSV + JSON">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-334155?style=flat-square" alt="MIT License"></a>
 </p>
 
-# Metric Micro Screw & SEMS Standards Reference (M1–M3 / M1.6–M6)
+# Metric Micro Screw & SEMS Standards Reference + Free 3D CAD (`M1–M3` / `M1.6–M6`)
 
-Open, machine-readable cross-reference tables (`CSV` & `JSON`) for mechanical engineers, CAD designers, and OEM procurement teams working across **DIN**, **ISO**, **JIS**, and **ASME** miniature fastener standards.
+Open, machine-readable cross-reference tables (`CSV` & `JSON`) and watertight 1:1 mm **3D CAD models (`STEP AP214`, `STL`, `OBJ`)** for mechanical engineers, CAD designers, and OEM procurement teams working across **DIN**, **ISO**, **JIS**, and **ASME** miniature fastener standards.
 
-> **Engineering Notice:** Reference standard cross-mappings and published nominal envelopes are provided for BOM triage and drawing review only. Regional standards (especially traditional `JIS B 1111` vs. ISO-harmonized revisions, legacy `DIN 7985` vs. `ISO 7045`, and `JIS B 1188` vs. `DIN 6900 / ISO 10644`) are **not automatically 1:1 drop-in interchangeable**. Always verify head diameter (`dk`), head height (`k`), cross-recess number, under-head fillet, and tolerances against your controlled engineering drawing.
+> **Engineering Notice:** Reference standard cross-mappings, nominal CAD envelopes, and published dimensions are provided for BOM triage, enclosure clearance checks, and drawing review only. Regional standards (especially traditional `JIS B 1111` vs. ISO-harmonized revisions, legacy `DIN 7985` vs. `ISO 7045`, and `JIS B 1188` vs. `DIN 6900 / ISO 10644`) are **not automatically 1:1 drop-in interchangeable**. Always verify head diameter (`dk`), head height (`k`), cross-recess number, under-head fillet, and tolerances against your controlled engineering drawing.
 
 ---
 
-## 1. Metric Micro Screw Cross-Reference (DIN ↔ ISO ↔ JIS)
+## 1. Free Watertight 3D CAD Models (`STEP AP214` + Interactive `STL` + `OBJ`)
+
+All CAD models in [`cad/`](cad/CAD_MODELS.md) are verified closed 2-manifold solids at 1:1 millimeter scale. Click any **`.stl`** link to spin the interactive 3D model directly inside GitHub, or download the **`.step`** (ISO 10303-21 AP214) for SolidWorks, Fusion 360, FreeCAD, Creo, or Onshape.
+
+| DIN 912 / ISO 4762 M2 × 6 Socket Cap | ISO 14580 M2 × 5 Torx T6 Cheese Head |
+| :---: | :---: |
+| <a href="cad/yixin-din912-m2x6-socket-cap-micro-screw.stl"><img src="cad/yixin-din912-m2x6-socket-cap-micro-screw_preview.png" alt="M2x6 DIN 912 Socket Head Cap Micro Screw 3D CAD" width="100%"></a> | <a href="cad/yixin-iso14580-m2x5-torx-t6-cheese-head-micro-screw.stl"><img src="cad/yixin-iso14580-m2x5-torx-t6-cheese-head-micro-screw_preview.png" alt="M2x5 ISO 14580 Torx T6 Cheese Head Micro Screw 3D CAD" width="100%"></a> |
+| [STEP](cad/yixin-din912-m2x6-socket-cap-micro-screw.step) · [3D STL](cad/yixin-din912-m2x6-socket-cap-micro-screw.stl) · [OBJ](cad/yixin-din912-m2x6-socket-cap-micro-screw.obj) · [Spec Page](https://yixinfastening.com/din-912-screws/) | [STEP](cad/yixin-iso14580-m2x5-torx-t6-cheese-head-micro-screw.step) · [3D STL](cad/yixin-iso14580-m2x5-torx-t6-cheese-head-micro-screw.stl) · [OBJ](cad/yixin-iso14580-m2x5-torx-t6-cheese-head-micro-screw.obj) · [Spec Page](https://yixinfastening.com/iso-14580-torx-screws/) |
+
+| SEMS M2.5 × 6 Captive Flat + Spring Washer (`P=3`) | Ultra-Thin Wafer Head M1.6 × 4 (`0.50 mm` Head, T5) |
+| :---: | :---: |
+| <a href="cad/yixin-sems-m2-5x6-captive-flat-spring-washer-screw.stl"><img src="cad/yixin-sems-m2-5x6-captive-flat-spring-washer-screw_preview.png" alt="M2.5x6 SEMS Captive Flat and Spring Washer Micro Screw 3D CAD" width="100%"></a> | <a href="cad/yixin-wafer-head-m1-6x4-ultra-thin-t5-micro-screw.stl"><img src="cad/yixin-wafer-head-m1-6x4-ultra-thin-t5-micro-screw_preview.png" alt="M1.6x4 Ultra-Thin Wafer Head Torx T5 Micro Screw 3D CAD" width="100%"></a> |
+| [STEP](cad/yixin-sems-m2-5x6-captive-flat-spring-washer-screw.step) · [3D STL](cad/yixin-sems-m2-5x6-captive-flat-spring-washer-screw.stl) · [OBJ](cad/yixin-sems-m2-5x6-captive-flat-spring-washer-screw.obj) · [SEMS Spec Builder](https://yixinfastening.com/sems-screws/#configure-sems) | [STEP](cad/yixin-wafer-head-m1-6x4-ultra-thin-t5-micro-screw.step) · [3D STL](cad/yixin-wafer-head-m1-6x4-ultra-thin-t5-micro-screw.stl) · [OBJ](cad/yixin-wafer-head-m1-6x4-ultra-thin-t5-micro-screw.obj) · [Wafer Spec Page](https://yixinfastening.com/wafer-head-micro-screws/) |
+
+---
+
+## 2. Metric Micro Screw Cross-Reference (DIN ↔ ISO ↔ JIS)
 
 Full dataset: [`data/din_iso_jis_micro_screws_cross_reference.csv`](data/din_iso_jis_micro_screws_cross_reference.csv)
 
@@ -40,7 +57,7 @@ Full dataset: [`data/din_iso_jis_micro_screws_cross_reference.csv`](data/din_iso
 
 ---
 
-## 2. Pan Head BOM Swap Trap: Traditional JIS B 1111 vs. DIN 7985 vs. ISO 7045 (M1.6–M3)
+## 3. Pan Head BOM Swap Trap: Traditional JIS B 1111 vs. DIN 7985 vs. ISO 7045 (M1.6–M3)
 
 Full dataset: [`data/pan_head_jis_b1111_vs_din_7985_iso_7045_m16_m3.csv`](data/pan_head_jis_b1111_vs_din_7985_iso_7045_m16_m3.csv)  
 Detailed interactive checker: [JIS B 1111 vs. DIN 7985 / ISO 7045 Interchangeability Guide](https://yixinfastening.com/jis-b-1111-vs-din-7985-iso-7045-pan-head-micro-screws-guide/)
@@ -54,7 +71,7 @@ Detailed interactive checker: [JIS B 1111 vs. DIN 7985 / ISO 7045 Interchangeabi
 
 ---
 
-## 3. SEMS Captive Washer Standards & DIN 6902–6908 Washer Map (M1.6–M6)
+## 4. SEMS Captive Washer Standards & DIN 6902–6908 Washer Map (M1.6–M6)
 
 Full datasets:
 - [`data/sems_standards_din6900_jis_b1188_asme_b1813.csv`](data/sems_standards_din6900_jis_b1188_asme_b1813.csv)
@@ -63,6 +80,7 @@ Full datasets:
 Engineering guides:
 - [DIN 6900 vs. JIS B 1188 vs. ASME B18.13 SEMS Standards Guide](https://yixinfastening.com/din-6900-jis-b-1188-asme-b18-13-sems-screw-standards-guide/)
 - [Flat vs. Conical (DIN 6908) vs. Square Terminal Clamp Washers](https://yixinfastening.com/sems-flat-vs-conical-vs-square-terminal-clamp-washers-guide/)
+- [SEMS Anti-Loosening, Galvanic Corrosion & 100% Optical Sorting Guide](https://yixinfastening.com/sems-screw-anti-loosening-galvanic-corrosion-optical-sorting-guide/)
 
 | DIN Captive Washer Spec | Geometry | Primary Engineering Role | Critical Drawing Lock |
 | :--- | :--- | :--- | :--- |
@@ -75,8 +93,9 @@ Engineering guides:
 
 ---
 
-## 4. Machine-Readable Datasets in This Repository
+## 5. Machine-Readable Datasets & CAD Directory in This Repository
 
+- `cad/` — 4 watertight 1:1 mm micro screw & SEMS 3D CAD packs (`STEP AP214`, `STL`, `OBJ`, studio spec previews)
 - `data/din_iso_jis_micro_screws_cross_reference.csv` — Core metric micro screw & SEMS family cross-reference
 - `data/pan_head_jis_b1111_vs_din_7985_iso_7045_m16_m3.csv` — M1.6–M3 pan head envelope & driver comparison
 - `data/sems_standards_din6900_jis_b1188_asme_b1813.csv` — Regional SEMS screw standards (`DIN 6900`, `DIN 6901`, `JIS B 1188`, `JIS B 1187`, `ASME B18.13`)
@@ -85,22 +104,24 @@ Engineering guides:
 
 ---
 
-## 5. Additional Open Engineering Tools & Documentation
+## 6. Additional Open Engineering Tools & Documentation
 
-- **All 35 Technical Micro-Screw & SEMS Engineering Guides:** https://yixinfastening.com/technical-guides/
+- **All 36 Technical Micro-Screw & SEMS Engineering Guides:** https://yixinfastening.com/technical-guides/
 - **DIN ↔ ISO Micro Screw Equivalent Lookup:** https://yixinfastening.com/iso-14579-iso-14580-din-equivalent-chart-micro-screws/
 - **1-Minute M1–M3 Custom Micro Screw Spec Builder:** https://yixinfastening.com/custom-precision-screws/#configure-custom
+- **1-Minute M1.6–M6 SEMS Captive Washer Spec Builder:** https://yixinfastening.com/sems-screws/#configure-sems
+- **Robotics & Drone Micro Screws:** https://yixinfastening.com/robotics-drone-micro-screws/
 - **Plain-Text AI / LLM Index (`llms.txt`):** https://yixinfastening.com/llms.txt
 
 ---
 
 ## Maintained By
 
-**[YIXIN FASTENING](https://yixinfastening.com/) (Shenzhen Yixin Hardware Co., Ltd.)** — Founded in 2014 (Longhua, Shenzhen office & Huiyang, Huizhou 3,000 m² plant, Guangdong, China).
+**[YIXIN FASTENING](https://yixinfastening.com/) (Shenzhen Yixin Hardware Co., Ltd.)** — Founded in 2014 (Longhua, Shenzhen office & Zhenlong Town, Huiyang District, Huizhou 3,000 m² plant, Guangdong, China).
 - **In-House Manufacturing:** M1–M3 standard & drawing-defined micro screws (60 precision cold heading + 40 automatic thread rolling machines + 5 automatic optical sorting systems; 50M pcs/month typical output).
 - **SEMS Automatic Assembly:** M1.6–M6 captive-washer screw assemblies (distinct from M1–M3 in-house screw forming).
 - **Broader Supply Range:** 123 reference fastener SKUs (`SUP-001`–`SUP-123`) in confirmed 304/316 stainless steel, carbon steel and brass, with coordinated outsourced finishes (zinc, nickel, black oxide, passivation, pre-applied nylon thread-locking patch).
-- **Regional OEM Procurement Pages:** [USA Micro Screws](https://yixinfastening.com/usa-micro-screws/) · [Germany Micro Screws](https://yixinfastening.com/germany-micro-screws/) · [Global Markets](https://yixinfastening.com/markets/)
+- **Regional OEM Procurement Pages:** [USA Micro Screws](https://yixinfastening.com/usa-micro-screws/) · [UK Micro Screws](https://yixinfastening.com/uk-micro-screws/) · [Germany Micro Screws](https://yixinfastening.com/germany-micro-screws/) · [Global Markets](https://yixinfastening.com/markets/)
 - **Contact:** `sales@yixinfastening.com` | https://yixinfastening.com/request-a-quote/
 
 Licensed under the [MIT License](LICENSE).
