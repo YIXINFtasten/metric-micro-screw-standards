@@ -8,7 +8,13 @@
     "technical_guides": "https://yixinfastening.com/technical-guides/",
     "spec_builder": "https://yixinfastening.com/custom-precision-screws/#configure-custom",
     "location": "Shenzhen, Guangdong, China",
-    "contact_email": "sales@yixinfastening.com"
+    "contact_email": "sales@yixinfastening.com",
+    "localized_portals": {
+      "en": "https://yixinfastening.com/",
+      "de": "https://yixinfastening.com/de/",
+      "es": "https://yixinfastening.com/es/",
+      "ja": "https://yixinfastening.com/ja/"
+    }
   },
   "notice": "Reference published standard cross-mappings only; verify exact dimensions and tolerances against your controlled engineering drawing.",
   "datasets": {
@@ -260,6 +266,134 @@
         "primary_engineering_role": "Anti-rotating vertical wire clamping in electrical terminal blocks and relays",
         "critical_drawing_lock": "Lock square width/length wire-groove/lip direction and conductive finish"
       }
+    ],
+    "din912_iqc_checklist": [
+      {
+        "check_id": "IQC-01",
+        "control_point": "Hex across-flats (s) on 2.0 mm internal hex",
+        "rejected_backup_lot": "2.05 mm (loose fit)",
+        "yixin_production_control": "2.00-2.03 mm",
+        "inspection_method": "Calibrated Go / No-Go hex plug gauge",
+        "assembly_risk_mitigated": "Cuts radial bit play so torque spreads across all six flats instead of shearing corners"
+      },
+      {
+        "check_id": "IQC-02",
+        "control_point": "Hex socket depth (t) to flat bottom",
+        "rejected_backup_lot": "1.90 mm (shallow punch)",
+        "yixin_production_control": "1.95-1.98 mm",
+        "inspection_method": "Depth pin gauge or 2D/2.5D optical projector",
+        "assembly_risk_mitigated": "Ensures full driver wall engagement and prevents bit tilt during repeat tightening"
+      },
+      {
+        "check_id": "IQC-03",
+        "control_point": "Head top bevel, knurling & hex entrance burrs",
+        "rejected_backup_lot": "Collapsed bevel, shallow knurl, dull rim, internal hex burrs",
+        "yixin_production_control": "Uniform chamfer, crisp knurl, bright burr-free rim",
+        "inspection_method": "10x optical magnification on side profile and end face",
+        "assembly_risk_mitigated": "Eliminates instant incoming visual QC rejection on exposed housings and stops burrs blocking bit seating"
+      },
+      {
+        "check_id": "IQC-04",
+        "control_point": "Stainless raw wire grade & heat traceability",
+        "rejected_backup_lot": "Unverified ordinary stainless wire",
+        "yixin_production_control": "Verified 304HC cold-heading wire (ref. heat HY1909-5096, JIS G4314, 561 MPa)",
+        "inspection_method": "Batch-tied mill test certificate (MTC) review at quotation / incoming lot",
+        "assembly_risk_mitigated": "Consistent cold-heading flow and stronger hex walls that resist premature socket smearing"
+      },
+      {
+        "check_id": "IQC-05",
+        "control_point": "100% automated optical sorting (order-agreed option)",
+        "rejected_backup_lot": "Basic lot sampling only; defects reached assembly line",
+        "yixin_production_control": "Optional 100% automated optical sorting on 5 in-house sorting systems",
+        "inspection_method": "Pre-agreed sorting criteria defined against confirmed drawing before production",
+        "assembly_risk_mitigated": "Screens individual cosmetic, dimensional, or burr outliers for automated screwdriving lines"
+      }
+    ],
+    "cad_reference_models": [
+      {
+        "series": "DIN 912 / ISO 4762",
+        "size": "M2x6",
+        "dk_mm": 3.8,
+        "k_mm": 2.0,
+        "drive": "Hex 1.5 mm",
+        "step": "cad/yixin-din912-m2x6-socket-cap-micro-screw.step",
+        "stl": "cad/yixin-din912-m2x6-socket-cap-micro-screw.stl",
+        "url": "https://yixinfastening.com/din-912-screws/#cad-downloads"
+      },
+      {
+        "series": "ISO 14579",
+        "size": "M2x6",
+        "dk_mm": 3.8,
+        "k_mm": 2.0,
+        "drive": "Torx T6",
+        "step": "cad/yixin-iso14579-m2x6-t6.step",
+        "stl": "cad/yixin-iso14579-m2x6-t6.stl",
+        "url": "https://yixinfastening.com/iso-14579-torx-screws/#cad-downloads"
+      },
+      {
+        "series": "ISO 14580:2011",
+        "size": "M2x5",
+        "dk_mm": 3.8,
+        "k_mm": 1.55,
+        "drive": "Torx T6",
+        "note": "1.55 mm max head height per ISO 14580:2011; M1.6 is custom outside standard",
+        "step": "cad/yixin-iso14580-m2x5-torx-t6-cheese-head-micro-screw.step",
+        "stl": "cad/yixin-iso14580-m2x5-torx-t6-cheese-head-micro-screw.stl",
+        "url": "https://yixinfastening.com/iso-14580-torx-screws/#cad-downloads"
+      },
+      {
+        "series": "DIN 7984",
+        "size": "M2x6",
+        "dk_mm": 3.8,
+        "k_mm": 1.3,
+        "drive": "Hex 1.5 mm",
+        "step": "cad/yixin-din7984-m2x6.step",
+        "stl": "cad/yixin-din7984-m2x6.stl",
+        "url": "https://yixinfastening.com/din-7984-low-head-screws/#cad-downloads"
+      },
+      {
+        "series": "SEMS P=3 (Flat + Spring)",
+        "size": "M2.5x6",
+        "dk_mm": 5.0,
+        "k_mm": 1.85,
+        "drive": "Torx T8",
+        "step": "cad/yixin-sems-m2-5x6-captive-flat-spring-washer-screw.step",
+        "stl": "cad/yixin-sems-m2-5x6-captive-flat-spring-washer-screw.stl",
+        "url": "https://yixinfastening.com/sems-screws/#cad-downloads"
+      },
+      {
+        "series": "Ultra-Thin Wafer Head",
+        "size": "M1.6x4",
+        "dk_mm": 4.2,
+        "k_mm": 0.5,
+        "drive": "Torx T5",
+        "step": "cad/yixin-wafer-head-m1-6x4-ultra-thin-t5-micro-screw.step",
+        "stl": "cad/yixin-wafer-head-m1-6x4-ultra-thin-t5-micro-screw.stl",
+        "url": "https://yixinfastening.com/wafer-head-micro-screws/#cad-downloads"
+      },
+      {
+        "series": "DIN 7985 / ISO 7045",
+        "size": "M2x5",
+        "dk_mm": 4.0,
+        "k_mm": 1.6,
+        "drive": "Phillips PH0",
+        "step": "cad/yixin-din7985-m2x5-ph0.step",
+        "stl": "cad/yixin-din7985-m2x5-ph0.stl",
+        "url": "https://yixinfastening.com/din-7985-pan-head-micro-screws/#cad-downloads"
+      },
+      {
+        "series": "DIN 965 / ISO 14581 (90-deg CSK)",
+        "size": "M2x5",
+        "dk_mm": 3.8,
+        "k_mm": 1.2,
+        "drive": "Torx T6",
+        "note": "Overall length L includes 90-degree countersunk head",
+        "step": "cad/yixin-iso14581-m2x5-t6.step",
+        "stl": "cad/yixin-iso14581-m2x5-t6.stl",
+        "url": "https://yixinfastening.com/din-965-countersunk-micro-screws/#cad-downloads"
+      }
     ]
-  }
+  },
+  "version": "1.1.0",
+  "updated": "2026-12-30"
 }
